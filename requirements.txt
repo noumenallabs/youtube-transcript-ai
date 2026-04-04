@@ -1,0 +1,30 @@
+# Core dependencies
+yt-dlp>=2024.1.0
+
+# CLI and UI
+click>=8.1.0
+rich>=13.0.0
+
+# Data validation and utilities
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Transcription backends (choose based on your platform)
+# For Apple Silicon (M1/M2/M3) - DEFAULT
+mlx-whisper>=0.3.0; platform_machine == 'arm64' and sys_platform == 'darwin'
+mlx>=0.4.0; platform_machine == 'arm64' and sys_platform == 'darwin'
+
+# For OpenAI API (all platforms)
+openai>=1.0.0
+
+# For Groq API (all platforms, has free tier)
+groq>=0.4.0
+
+# For local CPU/CUDA (Linux/Windows)
+openai-whisper>=20231117
+
+# Development
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+ruff>=0.1.0
